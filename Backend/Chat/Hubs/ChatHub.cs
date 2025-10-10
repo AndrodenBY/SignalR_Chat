@@ -20,7 +20,7 @@ public class ChatHub(IDistributedCache cache) : Hub<IClient>
         await Clients
             .Group(connection.Room)
             .ReceiveMessage("Info", joinMessage);
-    }
+    }   
 
     public async Task SendMessage(string message)
     {

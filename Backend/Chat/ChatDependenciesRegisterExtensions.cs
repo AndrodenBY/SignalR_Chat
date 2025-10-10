@@ -1,6 +1,6 @@
 namespace Chat;
 
-public static class ChatDependenciesRegister
+public static class ChatDependenciesRegisterExtensions
 {
     public static void RegisterChatDependencies(this IServiceCollection services, IConfiguration configuration)
     {
